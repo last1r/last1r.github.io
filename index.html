@@ -4,9 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Артём Бабанин — Backend-разработчик, AI и Telegram-боты</title>
-  <meta name="description" content="Артём Бабанин — Python-разработчик и студент первого курса IT-специалитета Университета «Сириус». Проекты, образование и достижения." />
+  <meta name="description" content="Портфолио Артёма Бабанина — backend-разработка, Telegram-боты, AI, компьютерное зрение и создание информационных систем." />
   <meta name="author" content="Артём Бабанин" />
-  <meta name="theme-color" content="#151a1d" />
+  <meta name="theme-color" content="#070a12" />
 
   <!-- Open Graph
        Абсолютные адреса ниже нужно править только в одном месте: если сайт
@@ -14,7 +14,7 @@
        в canonical, og:url и og:image (например https://last1r.github.io/test_ai/...). -->
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Артём Бабанин — Backend-разработчик, AI и Telegram-боты" />
-  <meta property="og:description" content="Артём Бабанин — Python-разработчик и студент первого курса IT-специалитета Университета «Сириус». Проекты, образование и достижения." />
+  <meta property="og:description" content="Портфолио Артёма Бабанина — backend-разработка, Telegram-боты, AI, компьютерное зрение и создание информационных систем." />
   <meta property="og:image" content="https://last1r.github.io/assets/images/og-cover.png" />
   <meta property="og:image:alt" content="Артём Бабанин — backend, AI и Telegram-боты. Знак last1r и портрет." />
   <meta property="og:url" content="https://last1r.github.io" />
@@ -27,38 +27,201 @@
   <link rel="icon" type="image/png" sizes="64x64" href="assets/images/branding/favicon-64.png" />
   <link rel="apple-touch-icon" href="assets/images/branding/apple-touch-icon.png" />
 
-  <link rel="stylesheet" href="css/styles.css">
-  <script src="js/data.js" defer></script>
-  <script src="js/main.js" defer></script>
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
 </head>
-<body id="home">
-  <a class="skip" href="#about">К содержанию</a>
-  <header class="wrap">
-    <a class="brand" href="#home" aria-label="last1r — на главную"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 12l6-5v19m0-9 7-6"/></svg>last1r</a>
-    <nav aria-label="Навигация"><a href="#education">Образование</a><a href="#projects">Проекты</a><a href="#contact">Контакты</a></nav>
+<body>
+  <!-- Layered background -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow" aria-hidden="true"></div>
+  <a class="skip-link" href="#about">Перейти к содержанию</a>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#home" class="nav__logo" aria-label="Артём Бабанин — на главную">
+        <span class="nav__logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32"><path d="M9 11.6L14.6 7L14.6 26"/><path d="M14.6 17L21.4 11.4"/></svg>
+        </span>
+        <span class="nav__logo-text">last<span>1</span>r</span>
+      </a>
+
+      <nav class="nav__links" id="nav-links" aria-label="Основная навигация">
+        <a href="#about" class="nav__link">Обо мне</a>
+        <a href="#stack" class="nav__link">Стек</a>
+        <a href="#projects" class="nav__link">Проекты</a>
+        <a href="#achievements" class="nav__link">Достижения</a>
+        <a href="#workflow" class="nav__link">Процесс</a>
+        <a href="#contact" class="nav__link nav__link--cta">Связаться</a>
+      </nav>
+
+      <button class="nav__burger" id="nav-burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
   </header>
+
   <main>
-    <section class="hero wrap" id="about">
-      <div class="intro">
-        <p class="role">Python-разработчик</p>
-        <h1>Артём Бабанин</h1>
-        <p class="study">Учусь на <strong>1-м курсе</strong> IT-специалитета <strong>Университета «Сириус».</strong></p>
-        <p class="bio">Пишу на Python больше пяти лет. Сделал бота, который разбирает со школьниками ошибки, и приложение, которое по видео подсказывает, как выполнять упражнения.</p>
-        <div class="links"><a class="button" href="#projects">Посмотреть работы ↓</a><a href="https://github.com/last1r">GitHub ↗</a></div>
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" id="home">
+      <div class="hero__inner">
+        <div class="hero__content">
+          <div class="hero__status reveal">
+            <span class="dot"></span>
+            <span id="hero-status">Открыт к проектам</span>
+          </div>
+
+          <h1 class="hero__title reveal">Артём<br /><span class="accent">Бабанин</span></h1>
+
+          <p class="hero__role reveal">Backend-разработчик, создатель Telegram-ботов и&nbsp;AI-решений.</p>
+          <p class="hero__sirius">Учусь на <strong>1-м курсе</strong> IT-специалитета Университета <strong>«Сириус»</strong>.</p>
+
+          <div class="hero__actions reveal">
+            <a href="#projects" class="btn btn--primary">Смотреть проекты <span aria-hidden="true">→</span></a>
+            <a href="#contact" class="btn btn--ghost">Связаться</a>
+          </div>
+        </div>
+
+        <div class="hero__aside">
+          <!-- Portrait with asymmetric glass frame -->
+          <figure class="portrait reveal">
+            <div class="portrait__frame">
+              <div class="portrait__mesh" aria-hidden="true"></div>
+              <img id="hero-photo" src="assets/images/portrait/portrait-main.jpg" width="960" height="1056"
+                   alt="Портрет Артёма Бабанина" loading="eager" decoding="async" />
+              <div class="portrait__fallback" aria-hidden="true">
+                <span class="pf-mark">
+                  <svg viewBox="0 0 32 32"><path d="M9 11.6L14.6 7L14.6 26"/><path d="M14.6 17L21.4 11.4"/></svg>
+                </span>
+                <span class="pf-label">ARTEM BABANIN</span>
+              </div>
+            </div>
+          </figure>
+        </div>
       </div>
-      <img class="portrait" src="assets/images/portrait/portrait-main.jpg" width="1066" height="1280" alt="Артём работает за ноутбуком у окна">
+
     </section>
-    <section class="education wrap" id="education" aria-labelledby="edu-title">
-      <div><h2 id="edu-title">Где я учусь</h2><p>Научно-технологический университет «Сириус»</p>
-      <dl><div><dt>Программа</dt><dd>IT-специалитет</dd></div><div><dt>Курс</dt><dd>Первый</dd></div><div><dt>Что изучаю</dt><dd>Создание и разработку сложных информационных систем</dd></div></dl></div>
-      <img src="assets/images/university/university-mountains.webp" width="760" height="505" alt="Корпус Университета «Сириус» на фоне гор">
+
+    <!-- ===================== ABOUT ===================== -->
+    <section class="section about" id="about">
+      <div class="section__inner">
+        <div class="sec-head reveal">
+          <span class="sec-head__index">01 <i>/</i> Обо мне</span>
+          <h2 class="sec-head__title">Создаю системы, а&nbsp;не&nbsp;просто пишу код.</h2>
+        </div>
+        <div class="about__grid">
+          <div class="about__text reveal" id="about-text"></div>
+          <div class="about__stats reveal" id="about-stats"></div>
+        </div>
+      </div>
     </section>
-    <section class="wrap section" id="projects"><h2>Мои проекты</h2><div id="project-list"></div></section>
-    <section class="wrap section" id="achievements"><h2>Достижения и опыт</h2><div id="awards"></div></section>
-    <section class="wrap section" id="stack"><h2>С чем я работаю</h2><div id="stack-list"></div></section>
-    <section class="wrap section" id="workflow"><h2>Как я работаю</h2><div id="steps"></div></section>
-    <section class="wrap section" id="contact"><h2>Связаться со мной</h2><p>Открыт к стажировкам и совместным проектам. Написать мне можно в Telegram или по почте.</p><div class="links"><a class="button" href="https://t.me/last1r">Telegram · @last1r ↗</a><a href="mailto:artembabanin14474@gmail.com">artembabanin14474@gmail.com</a></div></section>
+
+    <!-- ===================== EDUCATION ===================== -->
+    <section class="section education">
+      <div class="section__inner">
+        <div class="edu-card reveal" id="edu-card"></div>
+      </div>
+    </section>
+
+    <!-- ===================== TECH STACK ===================== -->
+    <section class="section stack" id="stack">
+      <div class="section__inner">
+        <div class="sec-head reveal">
+          <span class="sec-head__index">02 <i>/</i> Технологический стек</span>
+          <h2 class="sec-head__title">Инструменты, которыми я&nbsp;создаю продукты.</h2>
+        </div>
+
+        <!-- System hub diagram -->
+        <div class="hub reveal" id="hub">
+          <div class="hub__node hub__node--center" data-hub="backend">BACKEND</div>
+          <div class="hub__node" data-hub="ai" style="--x:50%;--y:0%">AI</div>
+          <div class="hub__node" data-hub="database" style="--x:100%;--y:50%">DATABASE</div>
+          <div class="hub__node" data-hub="vision" style="--x:50%;--y:100%">COMPUTER VISION</div>
+          <div class="hub__node" data-hub="telegram" style="--x:0%;--y:50%">TELEGRAM</div>
+        </div>
+
+        <div id="stack-groups"></div>
+      </div>
+    </section>
+
+    <!-- ===================== PROJECTS ===================== -->
+    <section class="section projects" id="projects">
+      <div class="section__inner">
+        <div class="sec-head reveal">
+          <span class="sec-head__index">03 <i>/</i> Избранные проекты</span>
+          <h2 class="sec-head__title">Не просто проекты. Реальные системы.</h2>
+        </div>
+        <div class="projects__list" id="projects-list"></div>
+
+        <div class="projects__more reveal">
+          <p>Больше проектов и экспериментов — в GitHub.</p>
+          <a class="btn btn--primary" href="https://github.com/last1r" target="_blank" rel="noopener">VIEW GITHUB <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ACHIEVEMENTS ===================== -->
+    <section class="section achievements" id="achievements">
+      <div class="section__inner">
+        <div class="sec-head reveal">
+          <span class="sec-head__index">04 <i>/</i> Достижения</span>
+          <h2 class="sec-head__title">Результаты, которые можно измерить.</h2>
+        </div>
+        <div class="timeline" id="timeline"></div>
+      </div>
+    </section>
+
+    <!-- ===================== WORKFLOW ===================== -->
+    <section class="section workflow" id="workflow">
+      <div class="section__inner">
+        <div class="sec-head reveal">
+          <span class="sec-head__index">05 <i>/</i> Как я работаю</span>
+          <h2 class="sec-head__title">От идеи до работающей системы.</h2>
+        </div>
+        <div class="workflow__track" id="workflow-track" tabindex="0" aria-label="Этапы работы: анализ, архитектура, разработка, доработка"></div>
+        <p class="workflow__hint" aria-hidden="true">Листай <i>→</i> все 4 шага</p>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACT ===================== -->
+    <section class="section contact" id="contact">
+      <div class="section__inner">
+        <div class="sec-head reveal">
+          <span class="sec-head__index">06 <i>/</i> Контакты</span>
+          <h2 class="sec-head__title">Есть интересная задача?</h2>
+          <p class="contact__sub reveal">Давайте обсудим.</p>
+        </div>
+        <p class="contact__text reveal">Открыт к новым технологическим проектам, совместной разработке, соревнованиям, стажировкам и профессиональному развитию.</p>
+
+        <div class="contact__grid" id="contact-grid"></div>
+
+      </div>
+    </section>
   </main>
-  <footer class="wrap"><span>Артём Бабанин · 2026</span><div><a href="https://github.com/last1r">GitHub</a><a href="https://vk.com/id605896910">VK</a><a href="#home">Наверх ↑</a></div></footer>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <span class="footer__logo" aria-hidden="true">
+          <span class="footer__mark"><svg viewBox="0 0 32 32"><path d="M9 11.6L14.6 7L14.6 26"/><path d="M14.6 17L21.4 11.4"/></svg></span>
+          <span class="footer__nick">last<span>1</span>r</span>
+        </span>
+        <span class="footer__copy">© 2026 Артём Бабанин</span>
+        <span class="footer__line">Backend · AI · Telegram · Systems</span>
+      </div>
+      <div class="footer__links">
+        <a href="https://github.com/last1r" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://t.me/last1r" target="_blank" rel="noopener">Telegram</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
 </body>
 </html>

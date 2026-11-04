@@ -14,7 +14,7 @@ const portfolio = {
   heroLead: "Создаю надёжные backend-системы, Telegram-ботов, AI-инструменты и прикладные технологические решения — от идеи и архитектуры до рабочего продукта.",
   photo: "assets/images/portrait/portrait-main.jpg",
 
-  status: "OPEN TO TECHNOLOGY PROJECTS",
+  status: "Открыт к проектам",
 
   nav: [
     { id: "home", label: "Главная" },
@@ -142,7 +142,6 @@ const portfolio = {
     items: [
       {
         id: "studymate",
-        summary: "Разбирает ошибки в тесте и подбирает школьнику следующее задание.",
         code: "PROJECT / 001",
         name: "StudyMate",
         subtitle: "образовательный Telegram-бот с ИИ",
@@ -174,7 +173,6 @@ const portfolio = {
       },
       {
         id: "cv-trainer",
-        summary: "Следит за техникой упражнений через камеру и подсказывает, как исправить движение.",
         code: "PROJECT / 002",
         name: "Тренер по физической активности",
         subtitle: "с компьютерным зрением",
@@ -196,7 +194,6 @@ const portfolio = {
       },
       {
         id: "school-bot",
-        summary: "Объединяет дневник, запись на занятия и справочник преподавателей в Telegram.",
         code: "PROJECT / 003",
         name: "Бот для школы цифровых технологий",
         subtitle: "для учеников",
@@ -290,12 +287,10 @@ const portfolio = {
     heading: "Есть интересная задача?",
     sub: "Давайте обсудим.",
     text: "Открыт к новым технологическим проектам, совместной разработке, соревнованиям, стажировкам и профессиональному развитию.",
-    email: "artembabanin14474@gmail.com",
     links: [
       { label: "GitHub", url: "https://github.com/last1r", mono: "GH" },
       { label: "Telegram", url: "https://t.me/last1r", mono: "TG" },
       { label: "VK", url: "https://vk.com/id605896910", mono: "VK" },
-      { label: "Email", url: "mailto:artembabanin14474@gmail.com", mono: "@@" },
     ],
   },
 
