@@ -4,9 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Артём Бабанин — Backend-разработчик, AI и Telegram-боты</title>
-  <meta name="description" content="Портфолио Артёма Бабанина — backend-разработка, Telegram-боты, AI, компьютерное зрение и создание информационных систем." />
+  <meta name="description" content="Артём Бабанин — Python-разработчик и студент первого курса IT-специалитета Университета «Сириус». Проекты, образование и достижения." />
   <meta name="author" content="Артём Бабанин" />
-  <meta name="theme-color" content="#ffffff" />
+  <meta name="theme-color" content="#151a1d" />
 
   <!-- Open Graph
        Абсолютные адреса ниже нужно править только в одном месте: если сайт
@@ -14,7 +14,7 @@
        в canonical, og:url и og:image (например https://last1r.github.io/test_ai/...). -->
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Артём Бабанин — Backend-разработчик, AI и Telegram-боты" />
-  <meta property="og:description" content="Портфолио Артёма Бабанина — backend-разработка, Telegram-боты, AI, компьютерное зрение и создание информационных систем." />
+  <meta property="og:description" content="Артём Бабанин — Python-разработчик и студент первого курса IT-специалитета Университета «Сириус». Проекты, образование и достижения." />
   <meta property="og:image" content="https://last1r.github.io/assets/images/og-cover.png" />
   <meta property="og:image:alt" content="Артём Бабанин — backend, AI и Telegram-боты. Знак last1r и портрет." />
   <meta property="og:url" content="https://last1r.github.io" />
@@ -30,43 +30,35 @@
   <link rel="stylesheet" href="css/styles.css">
   <script src="js/data.js" defer></script>
   <script src="js/main.js" defer></script>
-  <script src="js/mesh.js" defer></script>
 </head>
 <body id="home">
-  <a class="skip" href="#projects">К проектам</a>
-  <header class="header wrap">
-    <a class="brand" href="#home" aria-label="last1r — на главную"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 12l6-5v19m0-9 7-6"/></svg>last1r<span>.</span></a>
-    <nav aria-label="Основная навигация"><a href="#projects">Проекты</a><a href="#about">Обо мне</a><a href="#stack">Стек</a></nav>
-    <a class="contact-nav" href="#contact">Связаться <span>↗</span></a>
+  <a class="skip" href="#about">К содержанию</a>
+  <header class="wrap">
+    <a class="brand" href="#home" aria-label="last1r — на главную"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 12l6-5v19m0-9 7-6"/></svg>last1r</a>
+    <nav aria-label="Навигация"><a href="#education">Образование</a><a href="#projects">Проекты</a><a href="#contact">Контакты</a></nav>
   </header>
   <main>
-    <section class="hero wrap" aria-labelledby="name">
+    <section class="hero wrap" id="about">
       <div class="intro">
-        <div class="byline"><img src="assets/images/portrait/portrait-main.jpg" width="38" height="38" alt=""><span>Артём Бабанин</span><span class="nick mono">/ last1r</span></div>
-        <h1 id="name">Backend<span>.</span><br>Python <em>&amp;</em> AI<span>.</span></h1>
-        <p class="lead">Разрабатываю API, Telegram-ботов и системы компьютерного зрения. Учусь в Университете «Сириус».</p>
-        <div class="actions"><a class="button" href="#projects">Мои проекты <span>↓</span></a><a class="under" href="https://github.com/last1r">GitHub ↗</a></div>
+        <p class="role">Python-разработчик</p>
+        <h1>Артём Бабанин</h1>
+        <p class="study">Учусь на <strong>1-м курсе</strong> IT-специалитета <strong>Университета «Сириус».</strong></p>
+        <p class="bio">Пишу на Python больше пяти лет. Сделал бота, который разбирает со школьниками ошибки, и приложение, которое по видео подсказывает, как выполнять упражнения.</p>
+        <div class="links"><a class="button" href="#projects">Посмотреть работы ↓</a><a href="https://github.com/last1r">GitHub ↗</a></div>
       </div>
-      <figure class="model" aria-label="Трёхмерная модель узла из точек">
-        <div class="ruler mono"><span>01 / POINT CLOUD</span><span>XYZ</span></div>
-        <canvas id="mesh" aria-hidden="true"></canvas>
-        <figcaption class="mono"><span>Математический узел</span><span>6 868 точек</span></figcaption>
-      </figure>
+      <img class="portrait" src="assets/images/portrait/portrait-main.jpg" width="1066" height="1280" alt="Артём работает за ноутбуком у окна">
     </section>
-    <section class="projects wrap section" id="projects">
-      <div class="section-top"><div><div class="eyebrow"><i class="line"></i> 01 / Работы</div><h2>Избранные проекты</h2></div><span class="count mono">03 проекта</span></div>
-      <div id="project-list" class="project-list"></div>
+    <section class="education wrap" id="education" aria-labelledby="edu-title">
+      <div><h2 id="edu-title">Где я учусь</h2><p>Научно-технологический университет «Сириус»</p>
+      <dl><div><dt>Программа</dt><dd>IT-специалитет</dd></div><div><dt>Курс</dt><dd>Первый</dd></div><div><dt>Что изучаю</dt><dd>Создание и разработку сложных информационных систем</dd></div></dl></div>
+      <img src="assets/images/university/university-mountains.webp" width="760" height="505" alt="Корпус Университета «Сириус» на фоне гор">
     </section>
-    <section class="about section wrap" id="about">
-      <div class="eyebrow"><i class="line"></i> 02 / Профиль</div><h2>Обо мне</h2>
-      <div class="bio"><div><p class="large-copy">Больше пяти лет пишу на Python.</p><p>Мне интересно, как код решает повседневные задачи. В своих проектах я работаю с асинхронными сервисами, нейросетями и компьютерным зрением.</p></div>
-      <figure class="campus"><img src="assets/images/university/university-mountains.webp" width="760" height="505" loading="lazy" alt="Кампус Университета «Сириус» на фоне гор"><figcaption>Университет «Сириус» · IT-специалитет <small>1 курс, разработка сложных информационных систем</small></figcaption></figure></div>
-    </section>
-    <section class="wrap section" id="stack"><div class="eyebrow"><i class="line"></i> 03 / Инструменты</div><h2>Мой стек</h2><div id="stack-list" class="stack-list"></div></section>
-    <section class="wrap section" id="achievements"><div class="eyebrow"><i class="line"></i> 04 / Опыт</div><h2>Достижения</h2><div id="awards"></div></section>
-    <section class="wrap section" id="workflow"><div class="eyebrow"><i class="line"></i> 05 / Процесс</div><h2>Как я работаю</h2><div class="steps" id="steps"></div></section>
-    <section id="contact"><div class="wrap contact-inner"><div class="eyebrow"><i class="line"></i> 06 / Контакты</div><h2>Обсудим <em>проект?</em></h2><p>Открыт к совместной разработке, соревнованиям и стажировкам.</p><div class="actions"><a class="button" href="https://t.me/last1r">Написать в Telegram ↗</a><a class="under" href="mailto:artembabanin14474@gmail.com">Электронная почта ↗</a></div></div></section>
+    <section class="wrap section" id="projects"><h2>Мои проекты</h2><div id="project-list"></div></section>
+    <section class="wrap section" id="achievements"><h2>Достижения и опыт</h2><div id="awards"></div></section>
+    <section class="wrap section" id="stack"><h2>С чем я работаю</h2><div id="stack-list"></div></section>
+    <section class="wrap section" id="workflow"><h2>Как я работаю</h2><div id="steps"></div></section>
+    <section class="wrap section" id="contact"><h2>Связаться со мной</h2><p>Открыт к стажировкам и совместным проектам. Написать мне можно в Telegram или по почте.</p><div class="links"><a class="button" href="https://t.me/last1r">Telegram · @last1r ↗</a><a href="mailto:artembabanin14474@gmail.com">artembabanin14474@gmail.com</a></div></section>
   </main>
-  <footer class="wrap"><span>© 2026 Артём Бабанин</span><div><a href="https://vk.com/id605896910">VK ↗</a><a href="https://github.com/last1r">GitHub ↗</a><a href="#home">Наверх ↑</a></div></footer>
+  <footer class="wrap"><span>Артём Бабанин · 2026</span><div><a href="https://github.com/last1r">GitHub</a><a href="https://vk.com/id605896910">VK</a><a href="#home">Наверх ↑</a></div></footer>
 </body>
 </html>
