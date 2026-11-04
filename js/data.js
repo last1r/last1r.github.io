@@ -142,6 +142,7 @@ const portfolio = {
     items: [
       {
         id: "studymate",
+        summary: "Разбирает ошибки в тесте и подбирает школьнику следующее задание.",
         code: "PROJECT / 001",
         name: "StudyMate",
         subtitle: "образовательный Telegram-бот с ИИ",
@@ -173,6 +174,7 @@ const portfolio = {
       },
       {
         id: "cv-trainer",
+        summary: "Следит за техникой упражнений через камеру и подсказывает, как исправить движение.",
         code: "PROJECT / 002",
         name: "Тренер по физической активности",
         subtitle: "с компьютерным зрением",
@@ -194,6 +196,7 @@ const portfolio = {
       },
       {
         id: "school-bot",
+        summary: "Объединяет дневник, запись на занятия и справочник преподавателей в Telegram.",
         code: "PROJECT / 003",
         name: "Бот для школы цифровых технологий",
         subtitle: "для учеников",

@@ -6,7 +6,7 @@
   <title>Артём Бабанин — Backend-разработчик, AI и Telegram-боты</title>
   <meta name="description" content="Портфолио Артёма Бабанина — backend-разработка, Telegram-боты, AI, компьютерное зрение и создание информационных систем." />
   <meta name="author" content="Артём Бабанин" />
-  <meta name="theme-color" content="#f8f7f2" />
+  <meta name="theme-color" content="#ffffff" />
 
   <!-- Open Graph
        Абсолютные адреса ниже нужно править только в одном месте: если сайт
@@ -30,6 +30,7 @@
   <link rel="stylesheet" href="css/styles.css">
   <script src="js/data.js" defer></script>
   <script src="js/main.js" defer></script>
+  <script src="js/mesh.js" defer></script>
 </head>
 <body id="home">
   <a class="skip" href="#projects">К проектам</a>
@@ -41,31 +42,29 @@
   <main>
     <section class="hero wrap" aria-labelledby="name">
       <div class="intro">
-        <div class="eyebrow"><i class="line"></i> Портфолио разработчика</div>
-        <h1 id="name">Артём<br><em>Бабанин<span>.</span></em></h1>
-        <p class="role">Backend-разработчик</p>
-        <p class="lead">Пишу на Python. Создаю Telegram-ботов, API и системы компьютерного зрения. Учусь в Университете «Сириус».</p>
-        <div class="actions"><a class="button" href="#projects">Смотреть проекты <span>↓</span></a><a class="under" href="https://github.com/last1r">GitHub ↗</a></div>
+        <div class="byline"><img src="assets/images/portrait/portrait-main.jpg" width="38" height="38" alt=""><span>Артём Бабанин</span><span class="nick mono">/ last1r</span></div>
+        <h1 id="name">Backend<span>.</span><br>Python <em>&amp;</em> AI<span>.</span></h1>
+        <p class="lead">Разрабатываю API, Telegram-ботов и системы компьютерного зрения. Учусь в Университете «Сириус».</p>
+        <div class="actions"><a class="button" href="#projects">Мои проекты <span>↓</span></a><a class="under" href="https://github.com/last1r">GitHub ↗</a></div>
       </div>
-      <figure class="hero-art">
-        <div class="art-meta mono"><span>FIG. 01</span><span>ПРОФИЛЬ / LAST1R</span></div>
-        <div class="contours" aria-hidden="true"><svg viewBox="0 0 500 500" preserveAspectRatio="xMidYMid slice"><defs><pattern id="rings" width="760" height="760" patternUnits="userSpaceOnUse" x="-480" y="-160"><circle cx="380" cy="380" r="20"/><circle cx="380" cy="380" r="30"/><circle cx="380" cy="380" r="40"/><circle cx="380" cy="380" r="50"/><circle cx="380" cy="380" r="60"/><circle cx="380" cy="380" r="70"/><circle cx="380" cy="380" r="80"/><circle cx="380" cy="380" r="90"/><circle cx="380" cy="380" r="100"/><circle cx="380" cy="380" r="110"/><circle cx="380" cy="380" r="120"/><circle cx="380" cy="380" r="130"/><circle cx="380" cy="380" r="140"/><circle cx="380" cy="380" r="150"/><circle cx="380" cy="380" r="160"/><circle cx="380" cy="380" r="170"/><circle cx="380" cy="380" r="180"/><circle cx="380" cy="380" r="190"/><circle cx="380" cy="380" r="200"/><circle cx="380" cy="380" r="210"/><circle cx="380" cy="380" r="220"/><circle cx="380" cy="380" r="230"/><circle cx="380" cy="380" r="240"/><circle cx="380" cy="380" r="250"/><circle cx="380" cy="380" r="260"/><circle cx="380" cy="380" r="270"/><circle cx="380" cy="380" r="280"/><circle cx="380" cy="380" r="290"/><circle cx="380" cy="380" r="300"/><circle cx="380" cy="380" r="310"/><circle cx="380" cy="380" r="320"/><circle cx="380" cy="380" r="330"/><circle cx="380" cy="380" r="340"/><circle cx="380" cy="380" r="350"/><circle cx="380" cy="380" r="360"/><circle cx="380" cy="380" r="370"/><circle cx="380" cy="380" r="380"/><circle cx="380" cy="380" r="390"/><circle cx="380" cy="380" r="400"/><circle cx="380" cy="380" r="410"/><circle cx="380" cy="380" r="420"/><circle cx="380" cy="380" r="430"/><circle cx="380" cy="380" r="440"/><circle cx="380" cy="380" r="450"/><circle cx="380" cy="380" r="460"/><circle cx="380" cy="380" r="470"/><circle cx="380" cy="380" r="480"/><circle cx="380" cy="380" r="490"/><circle cx="380" cy="380" r="500"/><circle cx="380" cy="380" r="510"/><circle cx="380" cy="380" r="520"/><circle cx="380" cy="380" r="530"/><circle cx="380" cy="380" r="540"/><circle cx="380" cy="380" r="550"/></pattern></defs><rect width="500" height="500" fill="url(#rings)"/></svg></div>
-        <div class="photo"><img src="assets/images/portrait/portrait-main.jpg" width="1066" height="1280" alt="Артём за работой у окна с видом на ночной город"></div>
-        <figcaption><span class="status"><i></i> Открыт к проектам</span><span class="cross" aria-hidden="true">✳</span></figcaption>
+      <figure class="model" aria-label="Трёхмерная модель узла из точек">
+        <div class="ruler mono"><span>01 / POINT CLOUD</span><span>XYZ</span></div>
+        <canvas id="mesh" aria-hidden="true"></canvas>
+        <figcaption class="mono"><span>Математический узел</span><span>6 868 точек</span></figcaption>
       </figure>
     </section>
     <section class="projects wrap section" id="projects">
-      <div class="section-top"><div><div class="eyebrow"><i class="line"></i> 01 / Практика</div><h2>Избранные проекты<span>.</span></h2></div><span class="count mono">[ 01 — 03 ]</span></div>
+      <div class="section-top"><div><div class="eyebrow"><i class="line"></i> 01 / Работы</div><h2>Избранные проекты</h2></div><span class="count mono">03 проекта</span></div>
       <div id="project-list" class="project-list"></div>
     </section>
     <section class="about section wrap" id="about">
-      <div class="eyebrow"><i class="line"></i> 02 / Профиль</div><h2>Обо мне<span>.</span></h2>
+      <div class="eyebrow"><i class="line"></i> 02 / Профиль</div><h2>Обо мне</h2>
       <div class="bio"><div><p class="large-copy">Больше пяти лет пишу на Python.</p><p>Мне интересно, как код решает повседневные задачи. В своих проектах я работаю с асинхронными сервисами, нейросетями и компьютерным зрением.</p></div>
       <figure class="campus"><img src="assets/images/university/university-mountains.webp" width="760" height="505" loading="lazy" alt="Кампус Университета «Сириус» на фоне гор"><figcaption>Университет «Сириус» · IT-специалитет <small>1 курс, разработка сложных информационных систем</small></figcaption></figure></div>
     </section>
-    <section class="wrap section" id="stack"><div class="eyebrow"><i class="line"></i> 03 / Инструменты</div><h2>Мой стек<span>.</span></h2><div id="stack-list" class="stack-list"></div></section>
-    <section class="wrap section" id="achievements"><div class="eyebrow"><i class="line"></i> 04 / Опыт</div><h2>Достижения<span>.</span></h2><div id="awards"></div></section>
-    <section class="wrap section" id="workflow"><div class="eyebrow"><i class="line"></i> 05 / Процесс</div><h2>Как я работаю<span>.</span></h2><div class="steps" id="steps"></div></section>
+    <section class="wrap section" id="stack"><div class="eyebrow"><i class="line"></i> 03 / Инструменты</div><h2>Мой стек</h2><div id="stack-list" class="stack-list"></div></section>
+    <section class="wrap section" id="achievements"><div class="eyebrow"><i class="line"></i> 04 / Опыт</div><h2>Достижения</h2><div id="awards"></div></section>
+    <section class="wrap section" id="workflow"><div class="eyebrow"><i class="line"></i> 05 / Процесс</div><h2>Как я работаю</h2><div class="steps" id="steps"></div></section>
     <section id="contact"><div class="wrap contact-inner"><div class="eyebrow"><i class="line"></i> 06 / Контакты</div><h2>Обсудим <em>проект?</em></h2><p>Открыт к совместной разработке, соревнованиям и стажировкам.</p><div class="actions"><a class="button" href="https://t.me/last1r">Написать в Telegram ↗</a><a class="under" href="mailto:artembabanin14474@gmail.com">Электронная почта ↗</a></div></div></section>
   </main>
   <footer class="wrap"><span>© 2026 Артём Бабанин</span><div><a href="https://vk.com/id605896910">VK ↗</a><a href="https://github.com/last1r">GitHub ↗</a><a href="#home">Наверх ↑</a></div></footer>
