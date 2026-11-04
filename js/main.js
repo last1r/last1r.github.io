@@ -140,8 +140,6 @@ function telegramMockup(m) {
 /* ---------- Render: projects ---------- */
 (function renderProjects() {
   const wrap = document.getElementById("projects-list");
-  document.getElementById("project-shortcuts").innerHTML = P.projects.items.map((p) =>
-    `<a href="#${esc(p.id)}" aria-label="${esc(p.name)}">${esc(p.id)}/</a>`).join("");
   wrap.innerHTML = P.projects.items.map((p) => {
     const chain = p.chain ? `<div class="chain">${p.chain.map((c) => `<span>${esc(c)}</span>`).join("")}</div>` : "";
     const feat = p.features ? `<ul class="project__feat">${p.features.map((f) => `<li>${esc(f)}</li>`).join("")}</ul>` : "";
