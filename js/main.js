@@ -60,7 +60,7 @@ const LVL_MAP = { ADVANCED: 3, INTERMEDIATE: 2, BASIC: 1 };
         ${g.items.map((s) => {
           const lv = LVL_MAP[s.level] || 1;
           return `
-          <div class="skill" data-tags="${esc(s.tags.join("|"))}">
+          <div class="skill">
             <div class="skill__top">
               <div>
                 <div class="skill__tech">${esc(s.tech)}</div>
@@ -75,21 +75,6 @@ const LVL_MAP = { ADVANCED: 3, INTERMEDIATE: 2, BASIC: 1 };
       </div>
     </div>`).join("");
 
-  // hub highlight on hover
-  const hub = document.getElementById("hub");
-  if (hub) {
-    document.querySelectorAll(".skill").forEach((el) => {
-      const tags = (el.dataset.tags || "").toLowerCase();
-      el.addEventListener("mouseenter", () => {
-        hub.querySelectorAll(".hub__node").forEach((n) => {
-          if (tags.includes(n.dataset.hub)) n.classList.add("lit");
-        });
-      });
-      el.addEventListener("mouseleave", () => {
-        hub.querySelectorAll(".hub__node").forEach((n) => n.classList.remove("lit"));
-      });
-    });
-  }
 })();
 
 /* ---------- Project side visuals (abstract, generated) ---------- */
@@ -155,6 +140,8 @@ function telegramMockup(m) {
 /* ---------- Render: projects ---------- */
 (function renderProjects() {
   const wrap = document.getElementById("projects-list");
+  document.getElementById("project-shortcuts").innerHTML = P.projects.items.map((p) =>
+    `<a href="#${esc(p.id)}" aria-label="${esc(p.name)}">${esc(p.id)}/</a>`).join("");
   wrap.innerHTML = P.projects.items.map((p) => {
     const chain = p.chain ? `<div class="chain">${p.chain.map((c) => `<span>${esc(c)}</span>`).join("")}</div>` : "";
     const feat = p.features ? `<ul class="project__feat">${p.features.map((f) => `<li>${esc(f)}</li>`).join("")}</ul>` : "";
@@ -172,7 +159,7 @@ function telegramMockup(m) {
           <figcaption>${esc(p.slide.caption)}</figcaption>
         </figure>` : "";
     return `
-    <article class="project reveal">
+    <article class="project reveal" id="${esc(p.id)}">
       <div class="project__body">
         <div class="project__code">
           <span>${esc(p.code)}</span>

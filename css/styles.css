@@ -251,6 +251,11 @@ main, .nav, .footer { position: relative; z-index: 2; }
 .t-dot--r { background: #ff5f57; } .t-dot--y { background: #febc2e; } .t-dot--g { background: #28c840; }
 .terminal__name { margin-left: 8px; font-family: var(--font-mono); font-size: 0.72rem; color: var(--ink-mute); letter-spacing: 0.05em; }
 .terminal__body { padding: 16px 18px 20px; font-family: var(--font-mono); font-size: 0.8rem; }
+.hero__lead { max-width: 50ch; margin-top: 16px; color: var(--ink-dim); }
+.project-index__links { display: flex; flex-wrap: wrap; gap: 8px 18px; padding: 12px 16px; font: .8rem/1.6 var(--font-mono); color: var(--accent); }
+.project-index__links a:hover { text-decoration: underline; }
+.project-index .terminal__name { margin: 0; }
+.project[id] { scroll-margin-top: calc(var(--nav-h) + 16px); }
 .terminal__section { color: var(--ink-dim); letter-spacing: 0.14em; margin-top: 4px; }
 .term-current { margin-top: 16px; }
 .terminal__rule { height: 1px; background: var(--line); margin: 8px 0 12px; }
@@ -360,21 +365,6 @@ main, .nav, .footer { position: relative; z-index: 2; }
 .edu-shot:hover img { transform: scale(1.05); filter: saturate(1) contrast(1.02) brightness(1); }
 
 /* ---------- Tech stack ---------- */
-.hub { display: none; } /* enhanced visual via cards; hub shown on wide screens */
-@media (min-width: 900px) {
-  .hub { display: block; position: relative; width: min(35rem, 80%); height: 18.75rem; margin: 0 auto clamp(2.875rem, 6vw, 4.375rem); }
-  .hub::before { content: ""; position: absolute; inset: 0; }
-  .hub__node {
-    position: absolute; left: var(--x); top: var(--y); transform: translate(-50%, -50%);
-    font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.1em; color: var(--ink-dim);
-    padding: 9px 14px; border: 1px solid var(--line-strong); border-radius: 100px; background: rgba(13,19,32,0.8);
-    transition: all 0.3s var(--ease); white-space: nowrap;
-  }
-  .hub__node--center { color: #05131b; background: var(--accent); border-color: var(--accent); font-weight: 700; box-shadow: 0 0 40px -6px rgba(53,224,255,0.6); padding: 16px 22px; font-size: 0.86rem; }
-  .hub__node.lit { color: var(--accent); border-color: var(--accent); box-shadow: 0 0 22px -4px rgba(53,224,255,0.5); }
-  .hub__node--center.lit { color: #05131b; }
-}
-
 .stack-group { margin-bottom: clamp(1.875rem, 4vw, 2.75rem); }
 .stack-group__head { display: flex; align-items: center; gap: 14px; margin-bottom: 18px; }
 .stack-group__name { font-family: var(--font-head); font-weight: 600; font-size: 1.05rem; color: var(--ink); }
