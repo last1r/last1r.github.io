@@ -12,7 +12,7 @@ const portfolio = {
   slogan: "Надёжные и современные решения, соблюдение сроков, эффективная коммуникация.",
   sirius: "Студент 1 курса IT-специалитета Университета «Сириус» по созданию и разработке сложных информационных систем.",
   heroLead: "Создаю надёжные backend-системы, Telegram-ботов, AI-инструменты и прикладные технологические решения — от идеи и архитектуры до рабочего продукта.",
-  photo: "assets/images/portrait/portrait-main.webp",
+  photo: "assets/images/portrait/portrait-main.jpg",
 
   status: "OPEN TO TECHNOLOGY PROJECTS",
 
